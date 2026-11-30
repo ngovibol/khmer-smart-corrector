@@ -1,0 +1,14 @@
+
+{
+  "name": "khmer-smart-corrector-server",
+  "version": "1.0.0",
+  "description": "Khmer Smart Corrector API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
