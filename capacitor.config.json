@@ -1,0 +1,6 @@
+{
+  "appId": "kh.gov.khmer.smartcorrector",
+  "appName": "Khmer Smart Corrector",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
